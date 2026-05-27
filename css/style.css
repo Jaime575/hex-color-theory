@@ -1,0 +1,59 @@
+.red{
+    height: 50px;
+    background-color: red;
+}
+
+.yellow{
+    height: 50px;
+    background-color: yellow;
+}
+
+.blue{
+    height: 50px;
+    background-color: blue;
+}
+
+.purple {
+    height: 50px;
+    background-color: purple;
+}
+
+.orange{
+    height: 50px;
+    background-color: orange;
+}
+
+.green {
+    height: 50px;
+    background-color: green;
+}
+
+.chartreuse{
+    height: 50px;
+    background-color: #7fff00;
+}
+
+.Amber{
+    height: 50px;
+    background-color: #ffbf00;
+}
+
+.vermillion{
+    height:50px;
+    background-color: #e34234;
+}
+
+.Magenta{
+    height: 50px;
+    background-color: #ff00ff;
+}
+
+.violet{
+    height:50px;
+    background-color: #8f00ff;
+}
+
+.teal{
+    height:50px;
+    background-color: #008080;
+}
