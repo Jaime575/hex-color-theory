@@ -57,3 +57,90 @@
     height:50px;
     background-color: #008080;
 }
+
+/* THIS IS THE GENERATOR COLORS */
+.gen1 {
+    height:50px;
+    background-color: #0A2239;
+}
+.gen2 {
+    height:50px;
+    background-color: #53A2BE;
+}
+.gen3 {
+    height:50px;
+    background-color: #1D84B5;
+}
+.gen4 {
+    height:50px;
+    background-color:#132E32 ;
+}
+.gen5 {
+    height:50px;
+    background-color: #176087;
+}
+/* ALPHA 2 */
+
+.al1 {
+    height:50px;
+    background-color: #F59CA9;
+} 
+.al2 {
+    height:50px;
+    background-color: #F6828C;
+} 
+.al3 {
+    height:50px;
+    background-color: #DF57BC;
+} 
+.al4 {
+    height:50px;
+    background-color:#A03E99 ;
+} 
+.al5 {
+    height:50px;
+    background-color:#3B3561 ;
+} 
+
+/* 10 pal */
+
+.c1{
+    height:50px;
+    background-color:#2d00f7 ;
+}
+.c2{
+    height:50px;
+    background-color:#6a00f4 ;
+}
+.c3{
+    height:50px;
+    background-color:#8900f2 ;
+}
+.c4{
+    height:50px;
+    background-color:#a100f2;
+}
+.c5{
+    height:50px;
+    background-color:#b100e8 ;
+}
+.c6{
+    height:50px;
+    background-color: #bc00dd;
+}
+.c7{
+    height:50px;
+    background-color: #d100d1;
+}
+.c8{
+    height:50px;
+    background-color:#db00b6 ;
+}
+.c9{
+    height:50px;
+    background-color:#e500a4 ;
+}
+.c10{
+    height:50px;
+    background-color:#f20089;
+}
